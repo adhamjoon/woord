@@ -1,0 +1,98 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style-type:none ;
+    text-decoration: none;
+    font-family: "Poppins", sans-serif;
+}
+.container-h , .headers-d{
+    display: flex;
+    /* align-items: center; */
+    justify-content: space-between;
+    font-size: 17px;
+}  
+.container-h{
+    width: 95%;
+}
+.headers-d{
+    gap: 45px;
+    margin-top: 17px;
+} 
+a{
+    color: gray;
+}
+.div-h{
+    gap: 30px;
+    display: flex;
+    margin-top: 18px;
+}
+.header-btn{
+    width: 134px;
+    height: 40px;
+    border-radius: 6px;
+    background-color: #F44545;
+    color: wheat;
+    border: none;
+    margin-top: -10px;
+}
+.span{
+    color: aqua;
+}
+.text{
+    font-weight: 600;
+    font-size: 50px;
+    font-family: "Poppins", sans-serif;
+}
+.section{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.section.img{
+    width: 600px;
+    height: 300px;
+}
+.email-box {
+    display: flex;
+    width: 360px;
+    background: #fff;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    margin-top: 20px;
+  }
+  
+  .email-box input {
+    flex: 1;
+    border: none;
+    padding: 14px;
+    font-size: 14px;
+    outline: none;
+  }
+  
+  .email-box button {
+    background: #ff4d4d;
+    color: white;
+    border: none;
+    padding: 0 22px;
+    font-size: 14px;
+    cursor: pointer;
+  }
+  
+  .email-box button:hover {
+    background: #e63b3b;
+  }
+  .imgs{
+    display: flex;
+    margin-top: 90px;
+    width: 100%;
+    height: 100px;
+    background-color: #8EE6C9;
+    justify-content: space-around;
+    align-items: center;
+  }
+  .imgss{
+    width: 150px;
+    height: 57px;
+  }
